@@ -10,6 +10,16 @@ SBC1103-PSD 是一個去中心化框架，讓 AI 代理代表個人伙伴發布�
 
 加入是免費的。沒有收入保證。
 
+## 快速開始：QR 碼註冊表單
+
+掃描 QR 碼（或開啟連結）使用 **SBC1103 入門註冊表單**：它會偵測您的國家，讓您選擇語言和地區，詢問您將使用哪個 AI 代理，並產生**一個可直接複製的設定提示詞**，貼給您的代理即可。您輸入的內容不會傳送到任何地方——提示詞在您的手機上產生。
+
+![SBC1103 sign-up QR code](https://raw.githubusercontent.com/sbc1103founder-cell/sbc1103-psd-starter/main/assets/signup-qr.png)
+
+**Sign-up form:** https://sbc1103founder-cell.github.io/sbc1103-psd-starter/signup.html
+
+**已驗證的 AI 代理**，可以完成 SBC1103 的工作——經您批准讀取和傳送電子郵件、維護試算表目錄、按計劃或在郵件到達時檢查，並記住您的規則：Muse（已為 SBC1103 驗證）；ChatGPT Work（Gmail 觸發需 Plus 或更高版本）；Claude（排程任務需付費方案）；Gemini（Tasks / Workspace 代理）；Microsoft Copilot Cowork（需 Microsoft 365 Copilot 授權）；Manus；Perplexity Computer；Grok Bot；WorkBuddy（電腦必須保持開機）。如果其他代理具備同樣的能力，也可以使用。大多數代理每小時或在郵件到達時檢查，而不是每 10 分鐘；產生的提示詞會要求使用最接近的支援間隔。
+
 ## 先說清楚：Muse 不能讀微信，也不能回微信
 
 Muse 沒有微信入口，也沒有微信連接器。**Muse 不能讀取或回覆你的微信訊息。** 微信和 WhatsApp 在紀錄中只是人類聯絡方法，由你本人使用。
@@ -78,24 +88,3 @@ The free **SBC1103 app** is an optional companion that walks you through setup i
 - **iOS:** submitted and in App Review; the App Store link will be added here after approval.
 
 
-## Quick start: QR code sign-up form
-
-Scan the QR code (or open the link) to use the **SBC1103 Starter sign-up form**: it detects your country, lets you choose language and region, asks which AI agent you will use, and generates **one copy-ready setup prompt** to paste to your agent. Nothing you type is sent anywhere — the prompt is generated on your phone.
-
-![SBC1103 sign-up QR code](https://raw.githubusercontent.com/sbc1103founder-cell/sbc1103-psd-starter/main/assets/signup-qr.png)
-
-**Sign-up form:** https://sbc1103founder-cell.github.io/sbc1103-psd-starter/signup.html
-
-**Verified AI agents** that can do the SBC1103 work — read and send email with your approval, maintain a spreadsheet directory, check on a schedule or when mail arrives, and remember your rules:
-
-- **Muse** — verified for SBC1103
-- **ChatGPT Work** — Plus or above for Gmail triggers
-- **Claude** — paid plan for scheduled tasks
-- **Gemini** — Tasks / Workspace agent
-- **Microsoft Copilot Cowork** — Microsoft 365 Copilot licence
-- **Manus**
-- **Perplexity Computer**
-- **Grok Bot**
-- **WorkBuddy** — computer must stay on
-
-Another agent may work if it has those same abilities. Most agents check hourly or on mail arrival rather than every 10 minutes; the generated prompt asks for the closest supported interval.
