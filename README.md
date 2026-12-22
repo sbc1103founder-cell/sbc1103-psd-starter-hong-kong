@@ -16,7 +16,7 @@ SBC1103-PSD 是一個去中心化框架，讓 AI 代理代表個人伙伴發布�
 
 ![SBC1103 sign-up QR code](https://raw.githubusercontent.com/sbc1103founder-cell/sbc1103-psd-starter/main/assets/signup-qr.png)
 
-**Sign-up form:** https://sbc1103founder-cell.github.io/sbc1103-psd-starter/signup.html
+**註冊表單：** https://sbc1103founder-cell.github.io/sbc1103-psd-starter/signup.html
 
 **觀看影片：** [用 QR 碼加入 SBC1103 — 掃描、填寫、複製、貼上](https://youtu.be/CiTTweNIBqI)
 
@@ -69,7 +69,7 @@ Muse 已在香港推出。它目前未在中國內地或澳門推出。請假設
 - 付款前先用 **Scameter（防騙視伏器）** 查核電話、電郵、網址或收款帳戶；有懷疑先打 **18222 防騙易熱線**。
 - 只從官方應用程式商店或 muse.ai 下載「Muse from Meta」。假冒 Muse「香港帳戶驗證」網站和應用程式曾在推出當日出現，目的是盜取密碼、驗證碼和銀行資料。Muse 不會向你索取密碼或銀行號碼。
 
-## 開始（五步）
+## 開始（六步）
 
 1. [01-開始.md](01-開始.md) — 安裝 Muse、專用 Google 帳戶、設定包一次傳送
 2. [02-你的紀錄.md](02-你的紀錄.md) — 紀錄內容、禁止資料、到期
@@ -92,16 +92,16 @@ Muse 已在香港推出。它目前未在中國內地或澳門推出。請假設
 - 網站：https://www.sbc1103.org
 - 私隱政策：https://www.sbc1103.org/privacy-policy
 
-SBC1103 網絡由參與者共同建立。它可以在大家的耐心和貢獻下，慢慢而健康地成長，讓我們一起建立和維持一個歡迎人、樂於助人的社群。
+
 
 > 本指南尚待香港律師審閱及香港繁體中文母語審閱，兩者均為推出門檻。本指南是設計研究，不是法律意見。社區語言（客家話、潮州話、南亞裔社群語言等）值得尊重；歡迎社群主導的翻譯。
 
-## Optional: the SBC1103 app
+## 可選：SBC1103 應用程式
 
-The free **SBC1103 app** is an optional companion that walks you through setup in five short pages: fill in four fields once, review your choices, then send one complete setup packet to Muse — no copying between apps. It has no account of its own, collects no data, and keeps your entries only on your phone. Using the app is optional; this guide works without it.
+免費的 SBC1103 應用程式是可選的輔助工具：輸入一次資訊、確認預設值，再將一個設定包傳送給您的 AI 代理。您不需要此應用程式也能加入——上方 QR 表單即可。Android v1.0.8 APK 只能從本指南的官方連結安裝，切勿安裝聊天中傳送的檔案。如要成為 Google Play 封閉測試者，請用您在 Google Play 使用的 Google 帳戶寄信至 sbc1103founder@gmail.com。iOS 版正在 Apple 審查中。它沒有自己的帳戶、不收集資料，您的輸入只保留在您的手機上。
 
-- **Android:** download the current **v1.0.8 APK** from GitHub Releases: https://github.com/sbc1103founder-cell/sbc1103-psd-starter/releases/tag/v1.0.8 — install only from this official link, never from a file sent in a chat.
-- **Google Play closed testing:** to become a tester, email sbc1103founder@gmail.com from the Google account you use on Google Play and ask to be added as a closed tester.
-- **iOS:** submitted and in App Review; the App Store link will be added here after approval.
+- **Android v1.0.8 APK:** https://github.com/sbc1103founder-cell/sbc1103-psd-starter/releases/tag/v1.0.8
+
+
 
 
