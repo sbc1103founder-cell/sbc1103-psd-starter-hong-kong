@@ -110,9 +110,9 @@ Muse 已在香港推出。它目前未在中國內地或澳門推出。請假設
 
 ## 可選：SBC1103 應用程式
 
-免費的 SBC1103 應用程式是可選的輔助工具：輸入一次資訊、確認預設值，再將一個設定包傳送給您的 AI 代理。您不需要此應用程式也能加入——上方 QR 表單即可。Android v1.0.8 APK 只能從本指南的官方連結安裝，切勿安裝聊天中傳送的檔案。如要成為 Google Play 封閉測試者，請用您在 Google Play 使用的 Google 帳戶寄信至 sbc1103founder@gmail.com。iOS 版正在 Apple 審查中。它沒有自己的帳戶、不收集資料，您的輸入只保留在您的手機上。
+免費的 SBC1103 應用程式是可選的輔助工具：輸入一次資訊、確認預設值，再將一個設定包傳送給您的 AI 代理。您不需要此應用程式也能加入——上方 QR 表單即可。Android v1.0.9 APK 只能從本指南的官方連結安裝，切勿安裝聊天中傳送的檔案。如要成為 Google Play 封閉測試者，請用您在 Google Play 使用的 Google 帳戶寄信至 sbc1103founder@gmail.com。iOS 版正在 Apple 審查中。它沒有自己的帳戶、不收集資料，您的輸入只保留在您的手機上。
 
-- **Android v1.0.8 APK:** https://github.com/sbc1103founder-cell/sbc1103-psd-starter/releases/tag/v1.0.8
+- **Android v1.0.9 APK:** https://github.com/sbc1103founder-cell/sbc1103-psd-starter/releases/tag/v1.0.9
 
 
 
